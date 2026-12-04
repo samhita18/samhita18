@@ -1,61 +1,52 @@
-# Hari Samhita
+# Hi, I'm Hari Samhita
 
-Computer Science and Engineering (Artificial Intelligence & Machine Learning)  
-VIT Chennai, India
+### AI & Machine Learning Undergraduate | VIT Chennai
 
----
+I'm a Computer Science undergraduate specialising in Artificial Intelligence and Machine Learning. I enjoy building intelligent systems, experimenting with machine learning approaches, and exploring ways to make AI applications more reliable and effective.
 
-## About Me
-
-I am an undergraduate student pursuing B.Tech in Computer Science and Engineering with a specialization in Artificial Intelligence and Machine Learning at VIT Chennai. My interests lie in developing intelligent systems that solve real-world problems using AI, machine learning, and deep learning techniques. I am particularly inclined towards computer vision, spatio-temporal modeling, and ethical applications of AI.
-
-I am currently working on research and projects that combine CNNs, GNNs, and time-series analysis to derive meaningful insights from satellite imagery and unstructured data. I value clean code, reproducible research, and practical impact.
+My work spans applied ML, deep learning and Generative AI.
 
 ---
 
-## Skills
+### Areas of Interest
 
-**Languages:**  
-Python, Java, SQL, HTML, CSS
+- Machine Learning & Deep Learning
+- AI Engineering & Generative AI
+- Explainable and Reliable AI
+- Natural Language Processing
 
-**Frameworks and Libraries:**  
-TensorFlow, PyTorch, Pandas, NumPy
+### Tech Stack
 
-**Tools and Platforms:**  
-GitHub, Jupyter, Google Colab, VS Code
+**Languages:** Python · Java · C · SQL · Cypher
 
-**Web and Database:**  
-REST APIs, MySQL
+**ML/DL:** PyTorch · TensorFlow · Scikit-learn 
 
-**Areas of Interest:**  
-Machine Learning, Deep Learning, Graph Neural Networks, Spatio-Temporal Modeling
+**GenAI:** LangChain · LangGraph · RAG · GraphRAG · Transformers
 
----
+**Databases:** Neo4j · Pinecone · SQLite
 
-## Projects
+**Tools:** Git · Streamlit · Flask · Selenium · Pandas · NumPy · OpenCV
 
-**Glacier Melt Prediction using CNN + Spatio-Temporal GNN**  
-Developed a deep learning pipeline combining ResNet50 and GraphSAGE to analyze satellite-based glacier imagery and predict melt patterns without ground truth melt data. Achieved 79% accuracy using pixel-level changes and graph-based temporal modeling.
+### Experience & Research
 
-**Library Management System**  
-Designed a software tool for managing book inventories, student checkouts, and late returns using Java and MySQL. Includes admin login, book search, chatbot and borrowing history tracking with clean front-end forms and backend data handling
+- **AI Intern — Applexus Technologies:** Developed a hybrid GraphRAG application for SAP procurement and contract data analysis.
+- **Published Research — Springer LNCS, PReMI 2025:** Spatio-temporal Graph Neural Networks for Himalayan glacier analysis using satellite imagery.
 
-**Gesture-Controlled Robotic Arm (Embedded Project, Ongoing)**  
-Developing a robotic arm that responds to real-time hand gestures captured via sensors. The system uses microcontroller integration to translate gesture input into mechanical movement with future plans for wireless control and CV-based gesture recognition.
+### Selected Work
 
----
+- **Bank Liquidity Stress Prediction:** Applied machine learning to short-horizon liquidity stress prediction using US commercial bank data.
+- **Welldoc Hackathon:** Built an Excel-to-Java Selenium automation framework that reduced manual scripting effort.
+- **Explanation Stability Score:** Explored attribution stability and prediction reliability in machine learning models.
 
-## Certifications and Achievements
+### Currently Exploring
 
-- Deep Learning Specialization – Coursera (Andrew Ng)
-- AWS Cloud Certification – GeeksforGeeks
-- Spoken Tutorial – C Programming Certification, IIT Bombay
-- Spoken Tutorial – Python Programming Certification, IIT Bombay
+- Building reliable AI agents and evaluation systems
+- ML deployment, monitoring, and model reliability
+- Scalable AI/ML engineering
 
 ---
 
-## Contact
+### Let's Connect
 
-**LinkedIn:** www.linkedin.com/in/harisamhita
-**GitHub:**  https://github.com/samhita18
-**Email:** hari.samhita18@gmail.com 
+[LinkedIn](https://linkedin.com/in/harisamhita) · [Email](mailto:hari.samhita18@gmail.com)
+
