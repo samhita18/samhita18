@@ -1,4 +1,4 @@
-# Hi, I'm Hari Samhita
+# Hi, I'm Hari Samhita!
  
 **AI/ML undergraduate at VIT Chennai** · B.Tech CSE (AI & ML), graduating 2027
  
