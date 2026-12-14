@@ -33,8 +33,14 @@ I build machine-learning systems and like asking whether they actually work: whe
 ### Tools
  
 **Languages:** Python · Java · SQL · Cypher · C
+
+
 **ML:** PyTorch · scikit-learn · XGBoost · Hugging Face · PyTorch Geometric · SHAP
+
+
 **LLM / GenAI:** LangGraph · LangChain · RAG / GraphRAG · Groq · Mistral · Ollama
+
+
 **Data & infra:** Neo4j · Pinecone · PostgreSQL · SQLite · FastAPI · Streamlit · Docker
  
 ---
