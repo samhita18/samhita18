@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" width="100%" alt="Hari Samhita. Machine learning, LLM systems and data.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/robot-dark.svg">
+  <img src="assets/robot-light.svg" width="100%" alt="Hari Samhita. Machine learning, LLM systems and data. A small robot keeps pushing the last letter of the name back up.">
 </picture>
 
 **Final-year B.Tech in Computer Science (AI & ML), VIT Chennai · Graduating 2027**<br>
@@ -11,8 +11,6 @@ Open to full-time roles in AI/ML engineering, data and software · [LinkedIn](ht
 What interests me most in AI is the distance between a model that works in a notebook and a system people can depend on at work. Closing it takes more than modelling. It takes good data, careful testing, solid software and an answer the user can check.
 
 I enjoy all of those parts, and I like understanding the problem and the people who have it before choosing the technique.
-
-And that orange dot up there, the one that won't sit on the line? That's usually the one I want to ask about.
 
 ## What I care about
 
