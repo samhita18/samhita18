@@ -1,59 +1,68 @@
-# Hi, I'm Hari Samhita!
+<img src="comic/header.svg" width="100%" alt="Hari Samhita. I collect sentences that end too confidently. Claims like 'It's 99% accurate.' go by, and each full stop turns into a question mark.">
 
-**AI/ML undergraduate at VIT Chennai** · B.Tech CSE (AI & ML), graduating 2027
+Every project here started when a full stop turned into a question mark. This is the comic version. **Click a panel** to see what I did about it.
 
-I build machine-learning systems and like asking whether they actually work: whether a model's gain is real, whether its explanation can be trusted, and whether an LLM's answer is grounded in data. Recent work spans retrieval with citations, multi-agent LLM systems, knowledge graphs, and careful evaluation of ML models.
+Final-year AI & ML student at VIT Chennai, graduating in 2027 · [LinkedIn](https://linkedin.com/in/harisamhita) · [Email](mailto:hari.samhita18@gmail.com)
 
----
+## It looks right
 
-### Selected projects
+The mistakes that scare me are the ones that look like good news. A model that has quietly seen the answers scores beautifully. So does one that copies the rule used to label its data.
 
-**[RBI Regulatory Q&A](https://github.com/samhita18/rbi-regulatory-qa)**: Ask questions about the RBI's 368 Master Directions and get answers that quote the exact paragraph. Every quote is checked against the source, and it refuses when nothing supports an answer. On the held-out test set it answered 80 of 85 answerable questions, 75 of them correctly (93.8% when it answers), and refused all 25 out-of-scope ones. *FastAPI · BM25 · bge-small · Groq · Docker*
+<p>
+<a href="https://github.com/samhita18/churn-label-leakage"><img src="comic/churn.svg" width="400" alt="The model is 99% right. About the future? How?"></a>
+<a href="https://github.com/samhita18/bank-failure-label-construction"><img src="comic/bank.svg" width="400" alt="The smarter model wins. Or did it see the answer key?"></a>
+<a href="https://github.com/samhita18/explanation-stability-score"><img src="comic/explain.svg" width="400" alt="The AI explained why. And if I nudge it slightly?"></a>
+<a href="https://github.com/samhita18/rl-ocr-layout-correction"><img src="comic/ocr.svg" width="400" alt="It read every word. In which order?"></a>
+</p>
 
-**[Fresh grocery restocking with RL](https://github.com/samhita18/fresh-restock-rl)**: A PPO agent decides when to send a delivery truck and what to load, using real demand data and a simulated store. On 122 stores it never saw, it earned 6.5% more than fixed delivery days and 1.1% more than the best tuned rule (5 seeds). *PyTorch · FastAPI · React · GitHub Actions*
+<sub><a href="https://github.com/samhita18/churn-label-leakage">churn-label-leakage</a> · <a href="https://github.com/samhita18/bank-failure-label-construction">bank-failure-label-construction</a> · <a href="https://github.com/samhita18/explanation-stability-score">explanation-stability-score</a> · <a href="https://github.com/samhita18/rl-ocr-layout-correction">rl-ocr-layout-correction</a></sub>
 
-**[LexGate: legal statute identification](https://github.com/samhita18/lexgate)**: Predicts which IPC sections apply to an Indian criminal judgment (IL-TUR, 13,019 test cases): Hit@1 0.670, Recall@10 0.745. A calibrated abstention layer auto-accepts 67.6% of cases at a 20% error target, with 19.3% actual error on test. *scikit-learn · isotonic calibration · conformal prediction*
+## It's in there somewhere
 
-**[Himalayan snow forecasting with a spatio-temporal GNN](https://github.com/samhita18/himalayan-snow-stgnn)**: Forecasts next month's snow/ice cover for 1 km patches around the Gangotri glacier from 997 Sentinel-2 scenes. LSTM + GraphSAGE reaches R² 0.706 on an unseen 2025–26 test period; spatial context helps, but it only ties a strong gradient-boosting baseline. *PyTorch · scikit-learn · Sentinel-2 · NASA POWER*
+Nobody is missing information. They're drowning in it. An analyst has to look at every alert, and a buyer has to know which contract to open before reading a word of it.
 
-**[Customer Growth Analytics](https://github.com/samhita18/customer-growth-analytics)**: 1.47M real grocery transactions from 2,469 households: SQL warehouse, RFM segments, retention, a churn-risk model and a matched causal evaluation of marketing campaigns (lift about $0 once targeting is accounted for). *SQL (DuckDB) · pandas · scikit-learn · Power BI · GitHub Actions*
+<p>
+<a href="https://github.com/samhita18/soc-triage"><img src="comic/soc.svg" width="400" alt="The alarm went off. Which one of the 2,828?"></a>
+<a href="https://github.com/samhita18/logpulse"><img src="comic/logpulse.svg" width="400" alt="It's all in the logs. Who reads a million lines?"></a>
+<a href="https://github.com/samhita18/procurement-graphrag"><img src="comic/procurement.svg" width="400" alt="It's in the contract. Which contract? Which page?"></a>
+<a href="https://github.com/samhita18/contract-clause-conflicts"><img src="comic/clauses.svg" width="400" alt="Both sides signed it. Did they read clause 19?"></a>
+</p>
 
-**[Label construction in bank failure prediction](https://github.com/samhita18/bank-failure-label-construction)**: Do flexible models beat logistic regression because the data are nonlinear, or because they can see the rule that built the label? On 7,760 US banks (36 quarters of FFIEC Call Reports + FDIC failures), a boosted model's "gain" on a constructed stress label grows from 0% to ~100% as more of the labelling rule becomes visible, and its top split lands on the label's threshold. On real failures, flexibility adds nothing with 3 ratios but +0.02 AUC with the full balance sheet, through interactions (vs a spline logit, p = 0.001). *Python · scikit-learn · nested CV · DeLong tests*
+<sub><a href="https://github.com/samhita18/soc-triage">soc-triage</a> · <a href="https://github.com/samhita18/logpulse">logpulse</a> · <a href="https://github.com/samhita18/procurement-graphrag">procurement-graphrag</a> · <a href="https://github.com/samhita18/contract-clause-conflicts">contract-clause-conflicts</a></sub>
 
-**[LogPulse: log intelligence platform](https://github.com/samhita18/logpulse)**: Takes any log file, learns its parser with an LLM, detects anomalies, groups them into incidents, forecasts service risk and recommends verified actions. My focus was the incident-intelligence agents (correlation, forecasting, recommendations, advisor). *LangGraph · FastAPI · XGBoost · Next.js* · Bosch hackathon
+## But things keep moving
 
-**[SAP sales knowledge graph](https://github.com/samhita18/sap-sales-knowledge-graph)**: Ask business questions in plain English. An LLM writes Cypher over a Neo4j graph of 2,655 SAP-style entities, fixes its own failing queries, and answers only from the returned rows. *Neo4j · Cypher · Groq (gpt-oss-120b) · Streamlit* · internship POC
+Data on a laptop sits still. Tomatoes, snow, shoppers and last year's model don't. I wanted problems where *when* you act matters as much as what you do.
 
-**[Explanation Stability Score](https://github.com/samhita18/explanation-stability-score)**: Measures how much SHAP explanations drift under tiny input changes. Similar accuracy can hide very different stability: XGBoost's explanations drift about 20× more than Random Forest's. *SHAP · XGBoost · scikit-learn*
+<p>
+<a href="https://github.com/samhita18/rl-drift-recovery"><img src="comic/drift.svg" width="400" alt="We trained it last year. Is it still last year?"></a>
+<a href="https://github.com/samhita18/fresh-restock-rl"><img src="comic/restock.svg" width="400" alt="Order extra, just in case. And when it rots?"></a>
+<a href="https://github.com/samhita18/himalayan-snow-stgnn"><img src="comic/snow.svg" width="400" alt="The snow always comes back. How much, next month?"></a>
+<a href="https://github.com/samhita18/customer-growth-analytics"><img src="comic/campaign.svg" width="400" alt="They got the coupon, and bought. Wouldn't they have anyway?"></a>
+</p>
 
-**[GenAI test automation generator](https://github.com/samhita18/genai-test-automation-generator)**: Turns Excel test cases into a compiled Selenium + TestNG project. Rules read the usual wording and an LLM can plan the rest, but it never writes code, and rows it cannot turn into a real test are reported, not faked. In CI, the generated tests catch all 10 bugs planted in a demo portal. *Java · Selenium · TestNG · Apache POI* · **Welldoc Hackathon, 1st place / 100+ teams** (rebuilt since)
+<sub><a href="https://github.com/samhita18/rl-drift-recovery">rl-drift-recovery</a> · <a href="https://github.com/samhita18/fresh-restock-rl">fresh-restock-rl</a> · <a href="https://github.com/samhita18/himalayan-snow-stgnn">himalayan-snow-stgnn</a> · <a href="https://github.com/samhita18/customer-growth-analytics">customer-growth-analytics</a></sub>
 
----
+## Say so if you don't know
 
-### Research
+With a bank rule or a criminal charge, a confident wrong answer is worse than none. These four have to show their evidence, ask a person, or admit they can't.
 
-- **Springer LNCS (PReMI 2025):** spatio-temporal graph neural networks (ResNet50 + GraphSAGE) for Himalayan glacier melt prediction from Sentinel-2 satellite imagery
-- **Indian patent application [202641126103](https://github.com/samhita18/predictive-code-defect-detection) (published):** predictive code defect detection system
-- **Indian patent application [202641105609](https://github.com/samhita18/neurological-disorder-detection) (published):** multimodal EEG + neuroimaging system for detecting neurological disorders, using transformer cross-modal attention
+<p>
+<a href="https://github.com/samhita18/rbi-regulatory-qa"><img src="comic/rbi.svg" width="400" alt="The chatbot sounds very sure. Can it show me the paragraph?"></a>
+<a href="https://github.com/samhita18/lexgate"><img src="comic/lexgate.svg" width="400" alt="The model picked the law. What if it isn't sure?"></a>
+<a href="https://github.com/samhita18/langgraph-research-agent"><img src="comic/research.svg" width="400" alt="The AI read the papers. Who chose which ones?"></a>
+<a href="https://github.com/samhita18/genai-test-automation-generator"><img src="comic/tests.svg" width="400" alt="All the tests pass. Do they test anything?"></a>
+</p>
 
-### Experience
+<sub><a href="https://github.com/samhita18/rbi-regulatory-qa">rbi-regulatory-qa</a> · <a href="https://github.com/samhita18/lexgate">lexgate</a> · <a href="https://github.com/samhita18/langgraph-research-agent">langgraph-research-agent</a> · <a href="https://github.com/samhita18/genai-test-automation-generator">genai-test-automation-generator</a></sub>
 
-- **AI Intern, Applexus Technologies (2026):** hybrid GraphRAG retrieval over a knowledge graph, vector search and SQL, with a benchmark comparing retrieval strategies
-- **Research Intern, VIT Chennai (2025):** spatio-temporal GNNs on satellite imagery
+## Still asking
 
-### Tools
+- **Why are Alzheimer's scans and brain waves read separately,** when each sees what the other misses? That became a [patent application](https://github.com/samhita18/neurological-disorder-detection) (202641105609, published).
+- **Why do code checkers cry wolf until everyone ignores them?** That became [another one](https://github.com/samhita18/predictive-code-defect-detection) (202641126103, published).
+- **How fast is the ice melting?** My first-author paper in Springer LNCS (PReMI 2025) looks at Himalayan glaciers from satellite images. My 2025 research internship at VIT Chennai was on the same kind of models.
+- **Can a buyer just ask the SAP data a question?** That was my 2026 internship at Applexus Technologies.
 
-**Languages:** Python · Java · SQL · Cypher · C
+LogPulse, the OCR project and the original churn model were team work. So was the first version of the test generator, which won the Welldoc hackathon out of 100+ teams.
 
-
-**ML:** PyTorch · scikit-learn · conformal prediction · XGBoost · Hugging Face · PyTorch Geometric · SHAP
-
-
-**LLM / GenAI:** LangGraph · LangChain · RAG / GraphRAG · Groq · Mistral · Ollama
-
-
-**Data & infra:** DuckDB · Power BI · Neo4j · Pinecone · PostgreSQL · SQLite · FastAPI · Streamlit · Docker · GitHub Actions
-
----
-
-[LinkedIn](https://linkedin.com/in/harisamhita) · [Email](mailto:hari.samhita18@gmail.com)
+<sub>Python · Java · C · SQL · Cypher · PyTorch · scikit-learn · LangGraph · Neo4j · Pinecone · FastAPI · Docker · MLflow · Power BI</sub>

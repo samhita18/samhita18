@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 282" role="img" aria-label="The model picked the law. What if it isn&#8217;t sure?">
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;fill:#1d2433}.i{fill:none;stroke:#1d2433;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}.beam{animation:beam 4s ease-in-out infinite;transform-origin:210px 62px}@keyframes beam{0%,100%{transform:rotate(-9deg)}50%{transform:rotate(9deg)}}.hang{animation:hang 4s ease-in-out infinite}.hl{transform-origin:100px 62px}.hr{transform-origin:320px 62px}@keyframes hang{0%,100%{transform:rotate(9deg)}50%{transform:rotate(-9deg)}}
+.q{animation:pop 9s ease-out infinite;transform-origin:22px 262px}@keyframes pop{0%,14%{opacity:0;transform:scale(.8)}18%{opacity:1;transform:scale(1.05)}21%,97%{opacity:1;transform:scale(1)}100%{opacity:0}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<clipPath id="a"><rect x="3" y="3" width="414" height="276" rx="14"/></clipPath>
+<g clip-path="url(#a)"><rect width="420" height="282" fill="#ffffff"/><rect width="420" height="190" fill="#f7a8b8"/>
+<clipPath id="b"><rect width="420" height="188"/></clipPath><g clip-path="url(#b)"><path class="i" d="M210 44V174M160 180H260" style="stroke-width:8"/><g class="beam"><path class="i" d="M100 62H320" style="stroke-width:7"/><g class="hang hl"><path class="i" d="M100 62L66 122M100 62L134 122" /><path d="M58 122H142Q132 146 100 146Q68 146 58 122Z" fill="#ffffff" stroke="#1d2433" stroke-width="4"/></g><g class="hang hr"><path class="i" d="M320 62L286 122M320 62L354 122" /><path d="M278 122H362Q352 146 320 146Q288 146 278 122Z" fill="#ffffff" stroke="#1d2433" stroke-width="4"/></g></g><circle cx="210" cy="42" r="11" fill="#e63946" stroke="#1d2433" stroke-width="4"/></g>
+<line x1="0" x2="420" y1="190" y2="190" stroke="#1d2433" stroke-width="4"/>
+<text x="22" y="224" font-size="19" style="fill:#5b6475">The model picked the law.</text>
+<g class="q"><text x="22" y="258" font-size="24" font-weight="800" style="fill:#e63946">What if it isn&#8217;t sure?</text></g></g>
+<rect x="3" y="3" width="414" height="276" rx="14" fill="none" stroke="#1d2433" stroke-width="5"/>
+</svg>

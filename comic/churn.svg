@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 282" role="img" aria-label="The model is 99% right. About the future? How?">
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;fill:#1d2433}.i{fill:none;stroke:#1d2433;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}.slip{animation:slip 4.5s ease-in-out infinite}@keyframes slip{0%,30%{transform:translateX(-30px)}55%,80%{transform:translateX(74px)}100%{transform:translateX(-30px)}}.tw{animation:tw 1.6s infinite alternate}.t1{animation-delay:.5s}.t2{animation-delay:.9s}.t3{animation-delay:.2s}@keyframes tw{to{opacity:.1}}
+.q{animation:pop 9s ease-out infinite;transform-origin:22px 262px}@keyframes pop{0%,14%{opacity:0;transform:scale(.8)}18%{opacity:1;transform:scale(1.05)}21%,97%{opacity:1;transform:scale(1)}100%{opacity:0}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<clipPath id="a"><rect x="3" y="3" width="414" height="276" rx="14"/></clipPath>
+<g clip-path="url(#a)"><rect width="420" height="282" fill="#ffffff"/><rect width="420" height="190" fill="#ffd166"/>
+<clipPath id="b"><rect width="420" height="188"/></clipPath><g clip-path="url(#b)"><g transform="translate(196,142)"><g class="slip"><rect x="0" y="0" width="118" height="40" rx="3" fill="#ffffff" stroke="#1d2433" stroke-width="4" /><text x="66" y="27" font-size="19" text-anchor="middle" font-weight="700">answers</text></g></g><circle cx="210" cy="84" r="62" fill="#cdb4f6" stroke="#1d2433" stroke-width="4"/><path class="i" d="M172 62Q182 42 204 38" style="stroke:#fff"/><text x="210" y="97" font-size="36" text-anchor="middle" font-weight="700">99%</text><path d="M158 142H262L280 188H140Z" fill="#1d2433"/><g class="tw t0"><path class="i" d="M92 49V71M81 60H103" /></g><g class="tw t1"><path class="i" d="M330 35V57M319 46H341" /></g><g class="tw t2"><path class="i" d="M120 111V133M109 122H131" /></g><g class="tw t3"><path class="i" d="M352 95V117M341 106H363" /></g></g>
+<line x1="0" x2="420" y1="190" y2="190" stroke="#1d2433" stroke-width="4"/>
+<text x="22" y="224" font-size="19" style="fill:#5b6475">The model is 99% right.</text>
+<g class="q"><text x="22" y="258" font-size="24" font-weight="800" style="fill:#e63946">About the future? How?</text></g></g>
+<rect x="3" y="3" width="414" height="276" rx="14" fill="none" stroke="#1d2433" stroke-width="5"/>
+</svg>
