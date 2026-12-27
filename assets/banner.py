@@ -1,9 +1,10 @@
-"""Draws the banner: scattered points settle around a clear line, once. python assets/banner.py"""
+"""Draws the banner: scattered points settle around a clear line, except one. python assets/banner.py"""
 import math
 import random
 from pathlib import Path
 
 THEMES = {"light": ("#1f2328", "#59636e", "#0969da", "#8c959f"), "dark": ("#f0f6fc", "#9198a1", "#4493f8", "#6e7681")}
+OUTLIER = "#e8710a"
 W, H, X0, X1 = 860, 190, 540, 850
 
 
@@ -21,6 +22,9 @@ for theme, (ink, dim, accent, point) in THEMES.items():
         dx, dy = rng.uniform(-45, 45), rng.uniform(18, 172) - y
         css.append(f"@keyframes p{i}{{from{{transform:translate({dx:.0f}px,{dy:.0f}px);opacity:.25}}}}.p{i}{{animation-name:p{i}}}")
         dots.append(f'<circle class="p p{i}" cx="{x:.1f}" cy="{y:.1f}" r="3.2" fill="{point}"/>')
+    # the one that won't settle: it drifts in with the rest, then stays off the line
+    css.append(".o{animation:o 2.2s cubic-bezier(.3,0,.2,1) .5s both,sway 5s ease-in-out 3.8s infinite}@keyframes o{from{transform:translate(-40px,30px);opacity:.25}}@keyframes sway{50%{transform:translateY(-6px)}}")
+    dots.append(f'<circle class="o" cx="772" cy="136" r="5" fill="{OUTLIER}"/>')
     curve = "M" + "L".join(f"{x} {trend(x):.1f}" for x in range(X0, X1 + 1, 5))
     Path(__file__).with_name(f"banner-{theme}.svg").write_text(f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" role="img" aria-label="Hari Samhita. Machine learning, LLM systems and data">
 <style>text{{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}}

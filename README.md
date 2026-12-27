@@ -12,6 +12,8 @@ What interests me most in AI is the distance between a model that works in a not
 
 I enjoy all of those parts, and I like understanding the problem and the people who have it before choosing the technique.
 
+And that orange dot up there, the one that won't sit on the line? That's usually the one I want to ask about.
+
 ## What I care about
 
 - **Reliable language models.** They make knowledge far easier to reach. I'm interested in how to keep their answers grounded, sourced and honest about what they don't know.
