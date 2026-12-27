@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/robot-dark.svg">
-  <img src="assets/robot-light.svg" width="100%" alt="Hari Samhita. Machine learning, LLM systems and data. A small robot keeps pushing the last letter of the name back up.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/robot-chart-dark.svg">
+  <img src="assets/robot-chart-light.svg" width="100%" alt="Hari Samhita. Machine learning, LLM systems and data. A small robot looks after a bar chart whose last bar keeps falling over.">
 </picture>
 
 **Final-year B.Tech in Computer Science (AI & ML), VIT Chennai · Graduating 2027**<br>
